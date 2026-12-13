@@ -1,19 +1,19 @@
 {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mcpwarp/cli/releases/download/v0.3.1/mcpwarp_0.3.1_windows_amd64.zip",
+            "url": "https://github.com/mcpwarp/cli/releases/download/v0.3.2/mcpwarp_0.3.2_windows_amd64.zip",
             "bin": [
                 "mcpwarp.exe"
             ],
-            "hash": "8b7e5b61efc0d407b471d20019b73ad4f39f3814d0f742d8e0351781aa1d57b2"
+            "hash": "8250940522ed5e5752b2f58a3a11c8b46026ba7110272b396cb9b445cf8ef2aa"
         },
         "arm64": {
-            "url": "https://github.com/mcpwarp/cli/releases/download/v0.3.1/mcpwarp_0.3.1_windows_arm64.zip",
+            "url": "https://github.com/mcpwarp/cli/releases/download/v0.3.2/mcpwarp_0.3.2_windows_arm64.zip",
             "bin": [
                 "mcpwarp.exe"
             ],
-            "hash": "ca1c5a0c42a42ad9194fc7f8e58b95f3dc3f97f311de1050cade7648e31cb9c7"
+            "hash": "99d7cd79c8282e11a182fec6ad7ffd764f62a9e23806d95298e4473b31a4c67c"
         }
     },
     "homepage": "https://github.com/mcpwarp/cli",
